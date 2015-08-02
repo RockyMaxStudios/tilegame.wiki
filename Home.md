@@ -3,6 +3,9 @@ Welcome to the tilegame wiki!
 * Firstly go here and install this android SDK and studio...
 http://developer.android.com/sdk/installing/index.html?pkg=studio
 
+* Then get the JDK from here...
+http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+
 * Next we are using SourceTree to commit...
 https://www.sourcetreeapp.com/
 
